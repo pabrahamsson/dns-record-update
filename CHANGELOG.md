@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.5.17](https://github.com/pabrahamsson/dns-record-update/compare/v0.5.16...v0.5.17) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate rsdns to 0.33.0 ([c1ed37b](https://github.com/pabrahamsson/dns-record-update/commit/c1ed37b6ba404a01d5a9f6741ad7779af6c9e15f))
+* **deps:** update rust crate rsdns to 0.33.0 ([6e9321e](https://github.com/pabrahamsson/dns-record-update/commit/6e9321e01c300aedf7c666871e744c88e1b9bb8e))
+* **deps:** update rust crate rsdns to 0.34.0 ([3983d39](https://github.com/pabrahamsson/dns-record-update/commit/3983d39131dfce52c4f2a29129b8004a3c9cf085))
+* **deps:** update rust crate rsdns to 0.34.0 ([a6020ee](https://github.com/pabrahamsson/dns-record-update/commit/a6020eec9e3d4a8af36c4090929bbf1ec0b3f38c))
+
 ## [0.5.16](https://github.com/pabrahamsson/dns-record-update/compare/v0.5.15...v0.5.16) (2026-12-30)
 
 
